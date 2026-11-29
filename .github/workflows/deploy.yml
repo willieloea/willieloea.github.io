@@ -4,6 +4,7 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches: ["master"]
+  workflow_dispatch: # Allows manual fresh runs from the Actions tab
 
 # permissions of the GITHUB_TOKEN to allow deployment on GH Pages
 # (I need to study this further)
