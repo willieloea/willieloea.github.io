@@ -50,7 +50,7 @@
     \home{Western Cape}\quad
     \email{willieloea@gmail.com}\quad
     \phone{+27714943857}{071 494 3857}\quad
-    \website{willieloea.github.io}\quad
+    \website{willieloea.com}\quad
     \github{willieloea}
     \linkedin{willieloea}
     \x{willieloea} willieloea\quad
