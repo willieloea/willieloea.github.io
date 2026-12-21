@@ -47,7 +47,7 @@
 
     \vspace{0.5em}
     % contact info
-    \home{Western Cape}\quad
+    \home{Johannesburg}\quad
     \email{willieloea@gmail.com}\quad
     \phone{+27714943857}{071 494 3857}\quad
     \website{willieloea.com}\quad
